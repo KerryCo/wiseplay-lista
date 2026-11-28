@@ -1,9 +1,8 @@
 {
   "name": "EVENTOS DEPORTIVOS (ACESTREAM)",
-  "url": "https://gist.githubusercontent.com/josepimba/042fb622544317bf2a8f82efc7cdc315/raw/eventos.w3u",
+  "url": "https://raw.githubusercontent.com/KerryCo/wiseplay-lista/main/eventos.w3u",
   "author": "📅 Eventos de hoy Sábado",
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
-  "telegram": "infoiptvs",
   "stations": [
     {
       "name": "⏱18:45h ➤Alcorcón-Real Zaragoza",
