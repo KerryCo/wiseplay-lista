@@ -5,69 +5,6 @@
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 720p **",
-      "url": "acestream://32f87dff93a27622c63fb9adfd4622e0c45c8247"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://0eca0a78151c83e49a129951dd5fecdddc79282a"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://2bf448f1427783c565c75979c3560cfc92aa7b68"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 720p **",
-      "url": "acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ La 1 TVE 1080p **",
-      "url": "acestream://a7c69a64071b159edacab9df1c82fd47a81c54b2"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://379192c3ee5a15570e2c685179bc53cb7133cc6c"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://979d3b873871a5a9a56d3eb481ca77b707e01102"
-    },
-    {
       "name": "⏱14:30h ▷ Test de pretemporadaSesión 2-MotoGP VideopassDAZN (Ver en directo)DAZN MotoGP (M71 O105)M+ Vamos 2 (51)",
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/DAZMOT.png",
       "deporte": "MotoGP",
