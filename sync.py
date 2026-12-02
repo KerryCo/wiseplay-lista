@@ -12,10 +12,7 @@ SOURCE_URL = (
 )
 
 # URL pública de tu propia lista
-OWN_URL = (
-    "https://raw.githubusercontent.com/"
-    "KerryCo/wiseplay-lista/main/eventos.w3u"
-)
+OWN_URL = "http://bit.ly/realbetistv"
 
 OUTPUT_FILE = Path("eventos.w3u")
 
