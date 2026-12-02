@@ -5,69 +5,6 @@
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 720p **",
-      "url": "acestream://32f87dff93a27622c63fb9adfd4622e0c45c8247"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://0eca0a78151c83e49a129951dd5fecdddc79282a"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://2bf448f1427783c565c75979c3560cfc92aa7b68"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 720p **",
-      "url": "acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ La 1 TVE 1080p **",
-      "url": "acestream://ce0fca92582027ca221e06b7b4ba68339a75feff"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://379192c3ee5a15570e2c685179bc53cb7133cc6c"
-    },
-    {
-      "name": "⏱12:00h ▷ Sesión VespertinaPekín - Piscina corta-TeledeporteRTVE Play",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Campeonato del Mundo",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://979d3b873871a5a9a56d3eb481ca77b707e01102"
-    },
-    {
       "name": "⏱18:30h ▷ Rapid Bucuresti BC-Valencia Basket",
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/DAZBA.png",
       "deporte": "Euroliga FemeninaLiga Regular",
@@ -163,13 +100,6 @@
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/MLIGA.png",
       "deporte": "La Liga EA Sports",
       "info": "▶ M+ LaLiga 1080p **",
-      "url": "acestream://a0b794839c3d095ad594139b0b349169b7ea9e19"
-    },
-    {
-      "name": "⏱19:00h ▷ Real Sociedad-Real Madrid",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/MLIGA.png",
-      "deporte": "La Liga EA Sports",
-      "info": "▶ M+ LaLiga 1080p **",
       "url": "acestream://ed7e13883118caa91c23dd8778f0afe826e9de3e"
     },
     {
@@ -177,14 +107,14 @@
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/MLIGA.png",
       "deporte": "La Liga EA Sports",
       "info": "▶ M+ LaLiga 1080p **",
-      "url": "acestream://076fcd76a8a57177547bc34f949a161f541168c6"
+      "url": "acestream://a0b794839c3d095ad594139b0b349169b7ea9e19"
     },
     {
       "name": "⏱19:00h ▷ Real Sociedad-Real Madrid",
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/MLIGA.png",
       "deporte": "La Liga EA Sports",
-      "info": "▶ M+ LaLiga Bar 1080p *",
-      "url": "acestream://46d227244497b5258b4d06fe079a634aa7be8ebc"
+      "info": "▶ M+ LaLiga 1080p **",
+      "url": "acestream://076fcd76a8a57177547bc34f949a161f541168c6"
     },
     {
       "name": "⏱19:00h ▷ Real Sociedad-Real Madrid",
@@ -227,13 +157,6 @@
       "deporte": "Copa del Rey2ª Ronda",
       "info": "▶ Esport3 1080p *",
       "url": "acestream://21bc11d195f5753c396e390c215952d21541d04d"
-    },
-    {
-      "name": "⏱19:00h ▷ Portugalete-Deportivo",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/MLIG1.png",
-      "deporte": "Copa del Rey2ª Ronda",
-      "info": "▶ M+ LaLiga 2 720p **",
-      "url": "acestream://1a0648404d994959e326db01b08d62620ce725a6"
     },
     {
       "name": "⏱19:00h ▷ Portugalete-Deportivo",
@@ -569,7 +492,7 @@
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/GOLF+.png",
       "deporte": "Australian Open",
       "info": "▶ M+ Golf 1080p **",
-      "url": "acestream://314f1908ffe326b422bd8060e97744752aac6eac"
+      "url": "acestream://c824e48cf86967ce25268b509e8c8d8739c31ed7"
     },
     {
       "name": "⏱22:00h ▷ Jornada 1-Movistar Golf (M68)",
