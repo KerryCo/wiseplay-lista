@@ -1,44 +1,9 @@
 {
   "name": "EVENTOS DEPORTIVOS (ACESTREAM)",
   "url": "http://bit.ly/realbetistv",
-  "author": "📅 Eventos de hoy Domingo",
+  "author": "📅 Eventos de hoy Lunes",
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
-    {
-      "name": "⏱22:25h ▷ New England Patriots-Buffalo Bills",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
-      "deporte": "NFLLiga Regular",
-      "info": "▶ DAZN 1 720p *",
-      "url": "acestream://31c1bd0e1042d57254cf7c23d4d691eadbd1abb9"
-    },
-    {
-      "name": "⏱22:25h ▷ New England Patriots-Buffalo Bills",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
-      "deporte": "NFLLiga Regular",
-      "info": "▶ DAZN 1 1080p *",
-      "url": "acestream://dddff67edfa7061f643ec5ae0be110169850363d"
-    },
-    {
-      "name": "⏱22:25h ▷ New England Patriots-Buffalo Bills",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
-      "deporte": "NFLLiga Regular",
-      "info": "▶ DAZN 1 1080p **",
-      "url": "acestream://78124d96a1a4601e7910f50e36a16e35efcfb398"
-    },
-    {
-      "name": "⏱22:25h ▷ New England Patriots-Buffalo Bills",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
-      "deporte": "NFLLiga Regular",
-      "info": "▶ DAZN 1 --> NEW LOOP",
-      "url": "acestream://0560234787945a17522e284c4c22bb4df29f33b0"
-    },
-    {
-      "name": "⏱22:25h ▷ New England Patriots-Buffalo Bills",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
-      "deporte": "NFLLiga Regular",
-      "info": "▶ DAZN 1 --> SPORT TV",
-      "url": "acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151"
-    },
     {
       "name": "⏱23:00h ▷ River Plate-Independiente",
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/CHAPIO.png",
