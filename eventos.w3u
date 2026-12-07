@@ -5,39 +5,10 @@
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱23:00h ▷ River Plate-Independiente",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/CHAPIO.png",
-      "deporte": "Primera División ArgentinaSemifinales",
-      "info": "▶ M+ Liga de Campeones 1080p *",
-      "url": "acestream://1f0de44e02a173e86e17123f9cd162561f3227dd"
-    },
-    {
-      "name": "⏱23:00h ▷ River Plate-Independiente",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/CHAPIO.png",
-      "deporte": "Primera División ArgentinaSemifinales",
-      "info": "▶ M+ Liga de Campeones 1080p **",
-      "url": "acestream://db3c609301b0dff33ccbb8f46f1e71bdb58093c8"
-    },
-    {
-      "name": "⏱23:00h ▷ River Plate-Independiente",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/CHAPIO.png",
-      "deporte": "Primera División ArgentinaSemifinales",
-      "info": "▶ M+ Liga de Campeones 1080p **",
-      "url": "acestream://91af434b0bb521189286f8cbbab1aed39d7536fe"
-    },
-    {
-      "name": "⏱23:00h ▷ River Plate-Independiente",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/CHAPIO.png",
-      "deporte": "Primera División ArgentinaSemifinales",
-      "info": "▶ M+ Liga de Campeones 1080p **",
-      "url": "acestream://97df5b7824948972d041d8ca2a4d29c90b641bc9"
-    },
-    {
-      "name": "⏱23:00h ▷ River Plate-Independiente",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/CHAPIO.png",
-      "deporte": "Primera División ArgentinaSemifinales",
-      "info": "▶ LIGA DE CAMPEONES --> SPORT TV",
-      "url": "acestream://e572a5178ff72eed7d1d751a18b4b3419699f370"
+      "name": "✓ EVENTOS DEL DÍA FINALIZADOS",
+      "image": "https://i.ibb.co/yFpb2mLb/eventosdeportivos.png",
+      "info": "⏳ Próximamente nuevos eventos...",
+      "url": "https://bit.ly/4imVQk2"
     }
   ]
 }
