@@ -5,62 +5,6 @@
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱11:00h ▷ Rodiles FS-Alcorcón FS",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Primera Federación Femenina",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://299bd6a1886d10bdfa91a0a4a548bb0f39b5ecc6"
-    },
-    {
-      "name": "⏱11:00h ▷ Rodiles FS-Alcorcón FS",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Primera Federación Femenina",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://c1b0b9cc3ae824d1443da6f4202ea1523ed0ec77"
-    },
-    {
-      "name": "⏱11:00h ▷ Rodiles FS-Alcorcón FS",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Primera Federación Femenina",
-      "info": "▶ Teledeporte 720p **",
-      "url": "acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae"
-    },
-    {
-      "name": "⏱11:00h ▷ Rodiles FS-Alcorcón FS",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Primera Federación Femenina",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a"
-    },
-    {
-      "name": "⏱11:00h ▷ Rodiles FS-Alcorcón FS",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Primera Federación Femenina",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05"
-    },
-    {
-      "name": "⏱11:00h ▷ Rodiles FS-Alcorcón FS",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Primera Federación Femenina",
-      "info": "▶ La 1 TVE 1080p **",
-      "url": "acestream://123a73bfce50dd0820f14ac38ba0bc9c7895b677"
-    },
-    {
-      "name": "⏱11:00h ▷ Rodiles FS-Alcorcón FS",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Primera Federación Femenina",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://379192c3ee5a15570e2c685179bc53cb7133cc6c"
-    },
-    {
-      "name": "⏱11:00h ▷ Rodiles FS-Alcorcón FS",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Primera Federación Femenina",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://979d3b873871a5a9a56d3eb481ca77b707e01102"
-    },
-    {
       "name": "⏱12:00h ▷ FC Barcelona Academy-Man City Academy",
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/CHAPIO.png",
       "deporte": "UEFA Youth LeagueFase Liga",
