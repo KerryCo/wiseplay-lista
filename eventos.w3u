@@ -5,27 +5,6 @@
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱09:30h ▷ Jornada 1-Movistar Golf (M68)",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/GOLF+.png",
-      "deporte": "AfrAsia Bank Mauritius Open",
-      "info": "▶ M+ Golf 1080p *",
-      "url": "acestream://9bb2a7dc6c6a296609df8cc50e742a78194f7530"
-    },
-    {
-      "name": "⏱09:30h ▷ Jornada 1-Movistar Golf (M68)",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/GOLF+.png",
-      "deporte": "AfrAsia Bank Mauritius Open",
-      "info": "▶ M+ Golf 1080p **",
-      "url": "acestream://8121478d3d3e563ad6b98018bc1c0aeb2f6166eb"
-    },
-    {
-      "name": "⏱09:30h ▷ Jornada 1-Movistar Golf (M68)",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/GOLF+.png",
-      "deporte": "AfrAsia Bank Mauritius Open",
-      "info": "▶ MOVISTAR GOLF HD --> SPORT TV",
-      "url": "acestream://872608e734992db636eb79426802cd08f4029afb"
-    },
-    {
       "name": "⏱13:00h ▷ 1/4 Final FemeninoPremier Padel Finals-Red Bull TVM+ Vamos (11 y 50)M+ #Vamos Bar (307)M+ Deportes (63)",
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/CPDEP.png",
       "deporte": "Master Final",
