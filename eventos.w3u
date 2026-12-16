@@ -5,41 +5,6 @@
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱17:00h ▷ España-Holanda",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Women's FIH Pro League",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://379192c3ee5a15570e2c685179bc53cb7133cc6c"
-    },
-    {
-      "name": "⏱17:00h ▷ España-Holanda",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Women's FIH Pro League",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://979d3b873871a5a9a56d3eb481ca77b707e01102"
-    },
-    {
-      "name": "⏱17:00h ▷ Al-Fayha FC-Al Nassr",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/CHAP2.png",
-      "deporte": "Saudi Pro League",
-      "info": "▶ M+ Liga de Campeones 3 720p **",
-      "url": "acestream://fc3d482dd17e5652d64bac025b0050dcb15f1dac"
-    },
-    {
-      "name": "⏱17:00h ▷ Al-Fayha FC-Al Nassr",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/CHAP2.png",
-      "deporte": "Saudi Pro League",
-      "info": "▶ M+ Liga de Campeones 3 1080p *",
-      "url": "acestream://d3fb8576889bd7740279d4df2b25ad07a6a40d73"
-    },
-    {
-      "name": "⏱17:00h ▷ Al-Fayha FC-Al Nassr",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/CHAP2.png",
-      "deporte": "Saudi Pro League",
-      "info": "▶ LIGA DE CAMPEONES 3 --> SPORT TV",
-      "url": "acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373"
-    },
-    {
       "name": "⏱18:00h ▷ Holanda-Alemania",
       "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
       "deporte": "EHF Europeo FemeninoMain Round",
