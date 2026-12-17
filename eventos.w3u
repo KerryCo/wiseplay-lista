@@ -5,69 +5,6 @@
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱18:00h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Women's FIH Pro League",
-      "info": "▶ Teledeporte 720p *",
-      "url": "acestream://95335596286610dea0bb6676fbf2f0588f14b539"
-    },
-    {
-      "name": "⏱18:00h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Women's FIH Pro League",
-      "info": "▶ Teledeporte 720p **",
-      "url": "acestream://61d1eb8e127587dbf9b07c38a2f94685781d17df"
-    },
-    {
-      "name": "⏱18:00h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Women's FIH Pro League",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://b9d34d8912fcd31135ea413ab94ba15ed1a459bb"
-    },
-    {
-      "name": "⏱18:00h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Women's FIH Pro League",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://d2242470d11e5ea9b9342ac16bbff3505796eca5"
-    },
-    {
-      "name": "⏱18:00h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Women's FIH Pro League",
-      "info": "▶ Teledeporte 720p **",
-      "url": "acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae"
-    },
-    {
-      "name": "⏱18:00h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Women's FIH Pro League",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a"
-    },
-    {
-      "name": "⏱18:00h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Women's FIH Pro League",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05"
-    },
-    {
-      "name": "⏱18:00h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Women's FIH Pro League",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://379192c3ee5a15570e2c685179bc53cb7133cc6c"
-    },
-    {
-      "name": "⏱18:00h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Women's FIH Pro League",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://979d3b873871a5a9a56d3eb481ca77b707e01102"
-    },
-    {
       "name": "⏱19:00h ▷ Cádiz CF-Sporting Gijón",
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/MLIG2.png",
       "deporte": "Copa del Rey1/16 de Final",
