@@ -1,57 +1,14 @@
 {
   "name": "EVENTOS DEPORTIVOS (ACESTREAM)",
   "url": "http://bit.ly/realbetistv",
-  "author": "📅 Eventos de hoy Viernes",
+  "author": "📅 Eventos de hoy Sábado",
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱21:15h ▷ UD Ibiza-Real Murcia",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/MCOPA.png",
-      "deporte": "Primera FederaciónGrupo 2",
-      "info": "▶ RFEF TV 1080p **",
-      "url": "acestream://83cb4bd1cc2b9ce7a5bf8dedb36ea5481bc013ac"
-    },
-    {
-      "name": "⏱21:15h ▷ UD Ibiza-Real Murcia",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/MCOPA.png",
-      "deporte": "Primera FederaciónGrupo 2",
-      "info": "▶ RFEF TV 1080p **",
-      "url": "acestream://b2f4a84c248e90d2aecdd75f86d576702a6b667f"
-    },
-    {
-      "name": "⏱21:15h ▷ UD Ibiza-Real Murcia",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/MCOPA.png",
-      "deporte": "Primera FederaciónGrupo 2",
-      "info": "▶ RFEF TV 1080p *",
-      "url": "acestream://177796041773be99b489dd3ce86144f243e7355f"
-    },
-    {
-      "name": "⏱21:15h ▷ UD Ibiza-Real Murcia",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/MCOPA.png",
-      "deporte": "Primera FederaciónGrupo 2",
-      "info": "▶ RFEF TV 1080p **",
-      "url": "acestream://854ff9c607101791346111cd2366a392c3b8c351"
-    },
-    {
-      "name": "⏱21:15h ▷ UD Ibiza-Real Murcia",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/MCOPA.png",
-      "deporte": "Primera FederaciónGrupo 2",
-      "info": "▶ RFEF TV 1080p **",
-      "url": "acestream://3fbc1b7dc316f19b77e7f7cfc775a0af67adcc7f"
-    },
-    {
-      "name": "⏱21:15h ▷ UD Ibiza-Real Murcia",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/MCOPA.png",
-      "deporte": "Primera FederaciónGrupo 2",
-      "info": "▶ Canal 1 (1RFEF) (SOLO EVENTOS) --> NEW ERA V",
-      "url": "acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d"
-    },
-    {
-      "name": "⏱21:15h ▷ UD Ibiza-Real Murcia",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/MCOPA.png",
-      "deporte": "Primera FederaciónGrupo 2",
-      "info": "▶ Canal 2 (1RFEF) (SOLO EVENTOS) --> NEW ERA V",
-      "url": "acestream://8677d339ecddd75165c0015025f598b6215974cf"
+      "name": "✓ EVENTOS DEL DÍA FINALIZADOS",
+      "image": "https://i.ibb.co/yFpb2mLb/eventosdeportivos.png",
+      "info": "⏳ Próximamente nuevos eventos...",
+      "url": "https://bit.ly/4imVQk2"
     }
   ]
 }
