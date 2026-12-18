@@ -5,62 +5,6 @@
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱13:00h ▷ Sorteo Octavos de Final-Movistar Plus+ (M8): VER PARTIDORFEF.esTeledeporteRTVE PlayRFEF TV YouTube",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Rey",
-      "info": "▶ Teledeporte 720p *",
-      "url": "acestream://fb0579e07e6d8400912aac2513c3b64b0eb62649"
-    },
-    {
-      "name": "⏱13:00h ▷ Sorteo Octavos de Final-Movistar Plus+ (M8): VER PARTIDORFEF.esTeledeporteRTVE PlayRFEF TV YouTube",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Rey",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://724bd560abd94bae7cb31044c962b373df6a7097"
-    },
-    {
-      "name": "⏱13:00h ▷ Sorteo Octavos de Final-Movistar Plus+ (M8): VER PARTIDORFEF.esTeledeporteRTVE PlayRFEF TV YouTube",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Rey",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://491a83f7e52cecab268e3b9adbcf845846ba704a"
-    },
-    {
-      "name": "⏱13:00h ▷ Sorteo Octavos de Final-Movistar Plus+ (M8): VER PARTIDORFEF.esTeledeporteRTVE PlayRFEF TV YouTube",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Rey",
-      "info": "▶ Teledeporte 720p **",
-      "url": "acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae"
-    },
-    {
-      "name": "⏱13:00h ▷ Sorteo Octavos de Final-Movistar Plus+ (M8): VER PARTIDORFEF.esTeledeporteRTVE PlayRFEF TV YouTube",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Rey",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a"
-    },
-    {
-      "name": "⏱13:00h ▷ Sorteo Octavos de Final-Movistar Plus+ (M8): VER PARTIDORFEF.esTeledeporteRTVE PlayRFEF TV YouTube",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Rey",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05"
-    },
-    {
-      "name": "⏱13:00h ▷ Sorteo Octavos de Final-Movistar Plus+ (M8): VER PARTIDORFEF.esTeledeporteRTVE PlayRFEF TV YouTube",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Copa del Rey",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://379192c3ee5a15570e2c685179bc53cb7133cc6c"
-    },
-    {
-      "name": "⏱13:00h ▷ Sorteo Octavos de Final-Movistar Plus+ (M8): VER PARTIDORFEF.esTeledeporteRTVE PlayRFEF TV YouTube",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Copa del Rey",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://979d3b873871a5a9a56d3eb481ca77b707e01102"
-    },
-    {
       "name": "⏱16:00h ▷ Barça Basket B-Casademont Zaragoza B",
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/DAZBA.png",
       "deporte": "Liga UPrimera Fase",
