@@ -5,62 +5,6 @@
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱15:00h ▷ Amberes (Bélgica)Carrera masculina-HBO MAXTeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Mundo Ciclocross",
-      "info": "▶ Teledeporte 720p *",
-      "url": "acestream://68910a2b808f9b56e61f13775eff07c4fb448aa8"
-    },
-    {
-      "name": "⏱15:00h ▷ Amberes (Bélgica)Carrera masculina-HBO MAXTeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Mundo Ciclocross",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://7707d15c118931476263fe5e0c2431afa27afe6f"
-    },
-    {
-      "name": "⏱15:00h ▷ Amberes (Bélgica)Carrera masculina-HBO MAXTeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Mundo Ciclocross",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://4915307f3573752faf2a7390cee9dda8a48be080"
-    },
-    {
-      "name": "⏱15:00h ▷ Amberes (Bélgica)Carrera masculina-HBO MAXTeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Mundo Ciclocross",
-      "info": "▶ Teledeporte 720p **",
-      "url": "acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae"
-    },
-    {
-      "name": "⏱15:00h ▷ Amberes (Bélgica)Carrera masculina-HBO MAXTeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Mundo Ciclocross",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a"
-    },
-    {
-      "name": "⏱15:00h ▷ Amberes (Bélgica)Carrera masculina-HBO MAXTeledeporteRTVE Play",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "Copa del Mundo Ciclocross",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05"
-    },
-    {
-      "name": "⏱15:00h ▷ Amberes (Bélgica)Carrera masculina-HBO MAXTeledeporteRTVE Play",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Copa del Mundo Ciclocross",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://379192c3ee5a15570e2c685179bc53cb7133cc6c"
-    },
-    {
-      "name": "⏱15:00h ▷ Amberes (Bélgica)Carrera masculina-HBO MAXTeledeporteRTVE Play",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "Copa del Mundo Ciclocross",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://979d3b873871a5a9a56d3eb481ca77b707e01102"
-    },
-    {
       "name": "⏱16:00h ▷ Manchester City-Hull City",
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
       "deporte": "Premier League",
