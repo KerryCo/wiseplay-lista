@@ -9,20 +9,6 @@
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/MLIGS.png",
       "deporte": "LaLiga Hypermotion",
       "info": "▶ LaLiga TV Hypermotion 1080p *",
-      "url": "acestream://143365f98dbe6c62d0be1e48403f2a31a060e725"
-    },
-    {
-      "name": "⏱20:30h ▷ Celta B-Eldense",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/MLIGS.png",
-      "deporte": "LaLiga Hypermotion",
-      "info": "▶ LaLiga TV Hypermotion 1080p **",
-      "url": "acestream://ca3f0edd17216f4c8056d2c07801fec7087ab551"
-    },
-    {
-      "name": "⏱20:30h ▷ Celta B-Eldense",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/MLIGS.png",
-      "deporte": "LaLiga Hypermotion",
-      "info": "▶ LaLiga TV Hypermotion 1080p *",
       "url": "acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f"
     },
     {
@@ -36,43 +22,15 @@
       "name": "⏱21:00h ▷ Athletic Club-Real Betis",
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/DAZNLI.png",
       "deporte": "La Liga EA Sports",
-      "info": "▶ DAZN LaLiga 720p *",
-      "url": "acestream://645dc3b0e135e5e0a354d81f7f6faaf32561700b"
-    },
-    {
-      "name": "⏱21:00h ▷ Athletic Club-Real Betis",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/DAZNLI.png",
-      "deporte": "La Liga EA Sports",
-      "info": "▶ DAZN LaLiga 720p **",
-      "url": "acestream://6bdb9b7e3dd3a9a1e53ab962ac681db6219c54a8"
-    },
-    {
-      "name": "⏱21:00h ▷ Athletic Club-Real Betis",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/DAZNLI.png",
-      "deporte": "La Liga EA Sports",
       "info": "▶ DAZN LaLiga 1080p *",
       "url": "acestream://3bfecb2b7552ad6956bf9f2e489d7dbb58f149af"
     },
     {
       "name": "⏱21:00h ▷ Athletic Club-Real Betis",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/DAZNL2.png",
+      "image": "https://www.movistarplus.es/recorte/m-DP/canal/DAZNLI.png",
       "deporte": "La Liga EA Sports",
-      "info": "▶ DAZN LaLiga 2 720p *",
-      "url": "acestream://ed8ddc50935a8455f87feacd05f77aa3ebc47841"
-    },
-    {
-      "name": "⏱21:00h ▷ Athletic Club-Real Betis",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/DAZNL2.png",
-      "deporte": "La Liga EA Sports",
-      "info": "▶ DAZN LaLiga 2 1080p *",
-      "url": "acestream://10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85"
-    },
-    {
-      "name": "⏱21:00h ▷ Athletic Club-Real Betis",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/DAZNL5.png",
-      "deporte": "La Liga EA Sports",
-      "info": "▶ DAZN LaLiga 5 1080p **",
-      "url": "acestream://226e10f455aaedc26fd56b0250b3fdb55edc6cfa"
+      "info": "▶ DAZN LaLiga 1080p **",
+      "url": "acestream://3b3634a62aefad855c4ef988797430e11792e551"
     },
     {
       "name": "⏱21:00h ▷ Athletic Club-Real Betis",
@@ -101,6 +59,27 @@
       "deporte": "La Liga EA Sports",
       "info": "▶ DAZN LA LIGA 1 --> SPORT TV",
       "url": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a"
+    },
+    {
+      "name": "⏱21:00h ▷ Chelsea-Aston Villa",
+      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
+      "deporte": "Premier League",
+      "info": "▶ DAZN 1 720p *",
+      "url": "acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed"
+    },
+    {
+      "name": "⏱21:00h ▷ Chelsea-Aston Villa",
+      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
+      "deporte": "Premier League",
+      "info": "▶ DAZN 1 720p **",
+      "url": "acestream://132687edeb841ae5bb15955be2e2c210c6e7d6e6"
+    },
+    {
+      "name": "⏱21:00h ▷ Chelsea-Aston Villa",
+      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
+      "deporte": "Premier League",
+      "info": "▶ DAZN 1 1080p **",
+      "url": "acestream://b1a7a812a1640307edb27f275e6b7c5a92568fc2"
     },
     {
       "name": "⏱21:00h ▷ Chelsea-Aston Villa",
