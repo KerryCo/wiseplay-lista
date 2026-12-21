@@ -5,46 +5,10 @@
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱22:25h ▷ Las Vegas Raiders-Denver Broncos",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
-      "deporte": "NFLLiga Regular",
-      "info": "▶ DAZN 1 720p *",
-      "url": "acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed"
-    },
-    {
-      "name": "⏱22:25h ▷ Las Vegas Raiders-Denver Broncos",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
-      "deporte": "NFLLiga Regular",
-      "info": "▶ DAZN 1 720p **",
-      "url": "acestream://132687edeb841ae5bb15955be2e2c210c6e7d6e6"
-    },
-    {
-      "name": "⏱22:25h ▷ Las Vegas Raiders-Denver Broncos",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
-      "deporte": "NFLLiga Regular",
-      "info": "▶ DAZN 1 1080p *",
-      "url": "acestream://dddff67edfa7061f643ec5ae0be110169850363d"
-    },
-    {
-      "name": "⏱22:25h ▷ Las Vegas Raiders-Denver Broncos",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
-      "deporte": "NFLLiga Regular",
-      "info": "▶ DAZN 1 1080p **",
-      "url": "acestream://78124d96a1a4601e7910f50e36a16e35efcfb398"
-    },
-    {
-      "name": "⏱22:25h ▷ Las Vegas Raiders-Denver Broncos",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
-      "deporte": "NFLLiga Regular",
-      "info": "▶ DAZN 1 --> NEW LOOP",
-      "url": "acestream://0560234787945a17522e284c4c22bb4df29f33b0"
-    },
-    {
-      "name": "⏱22:25h ▷ Las Vegas Raiders-Denver Broncos",
-      "image": "https://www.movistarplus.es/recorte/m-DP/canal/M1SD.png",
-      "deporte": "NFLLiga Regular",
-      "info": "▶ DAZN 1 --> SPORT TV",
-      "url": "acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151"
+      "name": "✓ EVENTOS DEL DÍA FINALIZADOS",
+      "image": "https://i.ibb.co/yFpb2mLb/eventosdeportivos.png",
+      "info": "⏳ Próximamente nuevos eventos...",
+      "url": "https://bit.ly/4imVQk2"
     }
   ]
 }
