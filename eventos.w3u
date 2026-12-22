@@ -5,62 +5,6 @@
   "image": "https://i.ibb.co/0p2pc1vK/acestream.png",
   "stations": [
     {
-      "name": "⏱16:30h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "FIH Pro League",
-      "info": "▶ Teledeporte 720p **",
-      "url": "acestream://8fd6284178a3dd5bd21a71a9f4df35b72642b2ce"
-    },
-    {
-      "name": "⏱16:30h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "FIH Pro League",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://7707d15c118931476263fe5e0c2431afa27afe6f"
-    },
-    {
-      "name": "⏱16:30h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "FIH Pro League",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://f657aa9fff2f097864256ff03c38b00620f56a6b"
-    },
-    {
-      "name": "⏱16:30h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "FIH Pro League",
-      "info": "▶ Teledeporte 720p **",
-      "url": "acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae"
-    },
-    {
-      "name": "⏱16:30h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "FIH Pro League",
-      "info": "▶ Teledeporte 1080p *",
-      "url": "acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a"
-    },
-    {
-      "name": "⏱16:30h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/3yt9BqR0/Tve-teledeporte.png",
-      "deporte": "FIH Pro League",
-      "info": "▶ Teledeporte 1080p **",
-      "url": "acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05"
-    },
-    {
-      "name": "⏱16:30h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "FIH Pro League",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://379192c3ee5a15570e2c685179bc53cb7133cc6c"
-    },
-    {
-      "name": "⏱16:30h ▷ España-Bélgica",
-      "image": "https://i.ibb.co/R1k691h/Logo-La-1-svg.png",
-      "deporte": "FIH Pro League",
-      "info": "▶ La 1 TVE **",
-      "url": "acestream://979d3b873871a5a9a56d3eb481ca77b707e01102"
-    },
-    {
       "name": "⏱19:00h ▷ Lointek Gernika-IDK Euskotren",
       "image": "https://www.movistarplus.es/recorte/m-DP/canal/ARTHUR.png",
       "deporte": "Liga Femenina EndesaLiga Regular",
